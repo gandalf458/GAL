@@ -1,6 +1,6 @@
 # GAL
 
-**GAL: GAL Assembly Language**: a small assembly-like language of my own design, in the tradition of the Little Man Computer. It has one accumulator, one input stream and one output, and a front-panel playground where programs can be run at full speed or single-stepped one instruction at a time.
+**GAL: GAL Assembly Language** is a small assembly-like language of my own design, in the tradition of the Little Man Computer. It has one accumulator, one input stream and one output, and a front-panel playground where programs can be run at full speed or single-stepped one instruction at a time.
 
 **[Try it in your browser](https://www.compassion-in-business.co.uk/learning/assembler.php)**
  · [Introduction](https://www.compassion-in-business.co.uk/learning/learn-gal.php)
